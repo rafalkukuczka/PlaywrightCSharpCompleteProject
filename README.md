@@ -1,6 +1,6 @@
 # Playwright Testing in C# - Complete Downloadable Project
 
-This repository contains a complete example for the article **Playwright Testing in C#: Step-by-Step Guide for Reliable Web Applications**.
+This repository contains the complete companion project for the article [**Playwright Testing in C#: Step-by-Step Guide**](https://pkey.info/knowledge-base/playwright-testing-in-c-step-by-step-guide/) by [**PKey**](https://pkey.info/).
 
 It includes:
 
@@ -169,8 +169,10 @@ This project uses `Database.EnsureCreatedAsync()` for simplicity. In production 
 
 The goal of this repository is to demonstrate practical Playwright testing in C# with a working MVC application and repeatable seed data.
 
-## Suggested article section
-You can use this project as a downloadable companion for an article titled:
+## Related Guides & Services by PKey
 
-**Playwright Testing in c#:**
-https://pkey.info/knowledge-base/playwright-testing-in-c-step-by-step-guide/
+- [Playwright Testing in C#: Step-by-Step Guide](https://pkey.info/knowledge-base/playwright-testing-in-c-step-by-step-guide/)
+- [AI-Powered Test Automation: Selenium & Playwright](https://pkey.info/knowledge-base/ai-powered-test-automation-selenium-playwright/)
+- [Software Testing & .NET QA Automation Services](https://pkey.info/test-automation-for-net-applications/)
+- [C#/.NET Enterprise Software Development](https://pkey.info/csharp-dotnet-enterprise-software/)
+- [IT Staff Augmentation & Dedicated .NET / QA Engineers](https://pkey.info/it-staff-augmentation/)
